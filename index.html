@@ -1,0 +1,459 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sprint Analytics Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span>SA</span>
+                <div>
+                    <h2>SPRINT</h2>
+                    <p>ANALYTICS</p>
+                </div>
+            </div>
+
+            <p class="menu-title">MENU UTAMA</p>
+
+            <nav>
+                <a href="#overview" class="nav-link active">
+                    ◈ Overview
+                </a>
+
+                <a href="#race" class="nav-link">
+                    ◷ Race Analysis
+                </a>
+
+                <a href="#biomechanics" class="nav-link">
+                    ◉ Biomechanics
+                </a>
+
+                <a href="#video" class="nav-link">
+                    ▣ Video Analysis
+                </a>
+
+                <a href="#athletes" class="nav-link">
+                    ♙ Athlete Data
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>SPRINT ANALYTICS</p>
+                <small>Version 1.0</small>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="topbar">
+
+                <div>
+                    <h1>Dashboard Overview</h1>
+                    <p>Welcome to Sprint Performance Analytics</p>
+                </div>
+
+                <div class="profile">
+                    <div class="profile-icon">SA</div>
+                    <span>Administrator</span>
+                </div>
+
+            </header>
+
+
+            <!-- OVERVIEW -->
+            <section id="overview">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Performance Overview</h2>
+                        <p>Ringkasan performa perlombaan atlet</p>
+                    </div>
+
+                    <span class="status">● System Ready</span>
+                </div>
+
+
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <p>Total Athletes</p>
+                        <h2>24</h2>
+                        <small>Registered athletes</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Average Time</p>
+                        <h2>10.85 <span>sec</span></h2>
+                        <small>100 Meter Sprint</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Maximum Speed</p>
+                        <h2>10.20 <span>m/s</span></h2>
+                        <small>Peak velocity</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Best Performance</p>
+                        <h2>10.42 <span>sec</span></h2>
+                        <small>Personal best</small>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- RACE ANALYSIS -->
+            <section id="race" class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Race Analysis</h2>
+                        <p>Grafik perkembangan kecepatan atlet</p>
+                    </div>
+
+                    <span class="tag">100 Meter</span>
+                </div>
+
+                <div class="chart-card">
+
+                    <div class="chart-header">
+                        <div>
+                            <h3>Speed Progression</h3>
+                            <p>Kecepatan atlet berdasarkan jarak</p>
+                        </div>
+                        <span class="chart-unit">m/s</span>
+                    </div>
+
+                    <div class="chart-area">
+
+                        <div class="chart-y">
+                            <span>12</span>
+                            <span>9</span>
+                            <span>6</span>
+                            <span>3</span>
+                            <span>0</span>
+                        </div>
+
+                        <div class="chart-visual">
+
+                            <svg viewBox="0 0 700 240"
+                                preserveAspectRatio="none">
+
+                                <defs>
+                                    <linearGradient id="areaColor"
+                                        x1="0" y1="0" x2="0" y2="1">
+
+                                        <stop offset="0%"
+                                            stop-color="#3b82f6"
+                                            stop-opacity="0.35"/>
+
+                                        <stop offset="100%"
+                                            stop-color="#3b82f6"
+                                            stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+
+                                <path
+                                    d="M0 230 L70 160 L140 115
+                                    L210 85 L280 60 L350 42
+                                    L420 35 L490 40 L560 47
+                                    L630 55 L700 65
+                                    L700 240 L0 240 Z"
+                                    fill="url(#areaColor)"/>
+
+                                <polyline
+                                    points="0,230 70,160 140,115
+                                    210,85 280,60 350,42
+                                    420,35 490,40 560,47
+                                    630,55 700,65"
+                                    fill="none"
+                                    stroke="#3b82f6"
+                                    stroke-width="4"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"/>
+
+                            </svg>
+
+                            <div class="chart-x">
+                                <span>0 m</span>
+                                <span>10 m</span>
+                                <span>20 m</span>
+                                <span>30 m</span>
+                                <span>40 m</span>
+                                <span>50 m</span>
+                                <span>60 m</span>
+                                <span>70 m</span>
+                                <span>80 m</span>
+                                <span>90 m</span>
+                                <span>100 m</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- BIOMECHANICS -->
+            <section id="biomechanics" class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Biomechanical Analysis</h2>
+                        <p>Parameter gerakan dan sudut sendi</p>
+                    </div>
+                </div>
+
+                <div class="biomechanics-grid">
+
+                    <div class="bio-card">
+                        <p>Hip Angle</p>
+                        <h2>145°</h2>
+                        <small>Hip Joint</small>
+                    </div>
+
+                    <div class="bio-card">
+                        <p>Knee Angle</p>
+                        <h2>125°</h2>
+                        <small>Knee Joint</small>
+                    </div>
+
+                    <div class="bio-card">
+                        <p>Ankle Angle</p>
+                        <h2>110°</h2>
+                        <small>Ankle Joint</small>
+                    </div>
+
+                    <div class="bio-card">
+                        <p>Stride Frequency</p>
+                        <h2>4.5 Hz</h2>
+                        <small>Steps per second</small>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+           
+<!-- VIDEO ANALYSIS -->
+<section id="video" class="content-section">
+
+    <div class="section-heading">
+        <div>
+            <h2>Video Analysis</h2>
+            <p>Upload dan analisis video perlombaan atlet</p>
+        </div>
+    </div>
+
+    <!-- UPLOAD VIDEO -->
+    <div class="upload-card">
+
+        <div class="upload-area" id="uploadArea">
+
+            <div class="upload-icon">↑</div>
+
+            <h3>Upload Sprint Video</h3>
+
+            <p>
+                Pilih video perlombaan dari komputer kamu.
+            </p>
+
+            <label for="videoInput" class="upload-button">
+                Pilih Video
+            </label>
+
+            <input
+                type="file"
+                id="videoInput"
+                accept="video/*"
+                hidden
+            >
+
+            <small>Format video yang didukung browser</small>
+
+        </div>
+
+    </div>
+
+    <!-- YOUTUBE VIDEO INPUT -->
+<div class="youtube-upload-card">
+
+    <div class="youtube-heading">
+        <h3>Import from YouTube</h3>
+        <p>Masukkan link YouTube untuk menampilkan video secara langsung.</p>
+    </div>
+
+    <div class="youtube-input-group">
+        <input
+            type="text"
+            id="youtubeUrl"
+            placeholder="https://www.youtube.com/watch?v=..."
+        >
+
+        <button id="loadYoutubeBtn" type="button">
+            Load Video
+        </button>
+    </div>
+
+    <p id="youtubeError" class="youtube-error"></p>
+
+    <div id="youtubeContainer" class="youtube-player-container" hidden>
+        <iframe
+            id="youtubePlayer"
+            src=""
+            title="YouTube video player"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+
+        <button id="removeYoutubeBtn" class="remove-video-btn" type="button">
+            Hapus Video YouTube
+        </button>
+    </div>
+
+</div>
+
+    <!-- VIDEO PLAYER -->
+    <div class="video-card" id="videoContainer" hidden>
+
+        <div class="video-header">
+
+            <div>
+                <h3 id="videoName">Video Atlet</h3>
+                <p>Video Preview</p>
+            </div>
+
+            <button id="removeVideo" class="remove-button">
+                Hapus Video
+            </button>
+
+        </div>
+
+        <video
+            id="athleteVideo"
+            controls
+            playsinline
+        >
+            Browser kamu tidak mendukung video.
+        </video>
+
+        <div class="video-information">
+
+            <div>
+                <span>Durasi Video</span>
+                <strong id="videoDuration">00:00</strong>
+            </div>
+
+            <div>
+                <span>Resolusi</span>
+                <strong id="videoResolution">-</strong>
+            </div>
+
+            <div>
+                <span>Status</span>
+                <strong id="videoStatus">Video siap</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+            <!-- ATHLETE DATA -->
+            <section id="athletes" class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Athlete Performance</h2>
+                        <p>Data hasil perlombaan atlet</p>
+                    </div>
+                </div>
+
+                <div class="table-card">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Atlet</th>
+                                <th>Nomor</th>
+                                <th>Waktu</th>
+                                <th>Kecepatan</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Atlet 01</td>
+                                <td>100 m</td>
+                                <td>10.42 s</td>
+                                <td>10.20 m/s</td>
+                                <td><span class="badge">Best</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Atlet 02</td>
+                                <td>100 m</td>
+                                <td>10.65 s</td>
+                                <td>9.95 m/s</td>
+                                <td>Completed</td>
+                            </tr>
+
+                            <tr>
+                                <td>Atlet 03</td>
+                                <td>100 m</td>
+                                <td>10.81 s</td>
+                                <td>9.75 m/s</td>
+                                <td>Completed</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <footer>
+                Sprint Analytics © 2026
+                <span>Sports Performance Analysis System</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
